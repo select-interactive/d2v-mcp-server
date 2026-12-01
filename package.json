@@ -1,0 +1,32 @@
+{
+  "name": "d2v-mcp-server",
+  "version": "0.1.0",
+  "description": "Stdio MCP server for Data-To-Victory county master drafts. The app stays the API.",
+  "type": "module",
+  "bin": {
+    "d2v-mcp-server": "./bin/d2v-mcp-server.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./bin/d2v-mcp-server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/select-interactive/d2v-mcp-server.git"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
